@@ -2,6 +2,8 @@
 
 15-секундний вертикальний проморолик застосунку для нотаток.
 
-**[▶ Дивитися ролик](./aport-promo.mp4)**
+[![Анімоване прев’ю: песик із м’ячем](./aport-preview.gif)](https://raw.githubusercontent.com/Arteran/aport-promo/main/aport-promo.mp4)
 
-![Ілюстрація з ролика: песик із зеленим м’ячем](./dog-with-ball.jpg)
+**Натисни на GIF, щоб відкрити повний ролик зі звуком.**
+
+[Файл MP4 на GitHub](./aport-promo.mp4)
